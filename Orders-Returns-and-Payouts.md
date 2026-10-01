@@ -55,8 +55,8 @@ every book in an order is cancelled, there is no delivery charge either.
 ## Returns
 
 - Ask within **7 days of delivery**, for one book or a whole order.
-- A request needs a description, a bKash number for the refund, and optionally
-  photos.
+- A request needs a description, at least one photo, and a bKash number for
+  the refund.
 - An administrator approves or rejects it. The buyer and the seller are told.
 - Approved: the buyer sends the book with a courier the shop pays for, and the
   book's price is refunded within 15 working days of arrival. Delivery is not
@@ -92,10 +92,26 @@ number on their profile. Delivery charges are not included.
 | Payout sent | | ✅ | |
 | New review / reply | ✅ ² | ✅ ² | |
 | Review reported | | | ✅ |
-| Deal on a wishlisted book | ✅ | | |
+| Price below what they added it at ³ | ✅ | | |
+| Five or fewer left ³ | ✅ | ✅ | |
+| Sold out | | ✅ | |
+| Someone asked for a sold-out book | | ✅ | |
+| A requested book is back | ✅ ⁴ | | |
+| A message from the shop | ✅ | ✅ | |
 
 ¹ When someone else moved it. ² The seller hears of a review; the reviewer hears
-of a reply.
+of a reply. ³ Buyers with the book in their cart or on their wishlist. ⁴ Whoever
+asked for it.
+
+## E-mails
+
+| Event | Buyer | Seller |
+| --- | :---: | :---: |
+| Order confirmed | ✅ | ✅ |
+| Delivered | ✅ | ✅ |
+| Cancelled | ✅ | ✅ |
+| Return requested | | ✅ |
+| Return approved or rejected | ✅ | |
 
 The person who caused an event is not notified of their own action.
 Notifications arrive live and are kept for 90 days.

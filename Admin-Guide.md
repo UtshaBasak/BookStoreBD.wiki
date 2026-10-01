@@ -18,6 +18,7 @@ button. The logo at the top left goes back to the shop.
 | **Seller Payouts** | What sellers are owed and have been paid | To pay / in return window / paid; oldest, newest, amount |
 | **Reviews** | Every review in the shop | Stars, seller replied or not, reported or not; newest, oldest, rating, most reported |
 | **Reported Reviews** | Reviews someone objected to | Stars; most reported, newest, oldest, rating |
+| **Messages** | Notify or e-mail buyers and sellers | Chosen people, buyers, sellers or everyone |
 
 ## Orders
 
@@ -30,6 +31,9 @@ button. The logo at the top left goes back to the shop.
   are told why.
 
 Cancelled books stay in the order struck through, and are left out of every total.
+
+**Download PDF** on the order's page saves the full record, and the **Copy**
+button beside the order number copies it.
 
 ## Returns
 
@@ -60,6 +64,22 @@ towards the book's score until you decide.
 
 - **Remove the review** if it breaks the rules. It stops counting towards the score.
 - **It is fine — clear the reports** (in Reported Reviews) to leave it up and empty its reports.
+
+## Messages
+
+**Messages** sends something from the shop:
+
+1. **Send as** a notification (in the bell), an e-mail in the shop's design, or both.
+2. **To** everyone, buyers, sellers, or chosen people (find them by name or
+   e-mail and add them). Administrators are never among the recipients.
+   Sellers are accounts with a bKash merchant number; buyers are the rest.
+3. Write a **title** and **message**. A blank line starts a new paragraph in
+   the e-mail. Optionally add a **link** to a page on the site, such as
+   `/filter?deals=1`.
+4. The page says how many people it reaches. Press **Send**, then confirm.
+
+Each message is recorded in the audit log. E-mails to a large group take a
+while, and Gmail limits how many the shop can send in a day.
 
 ## Notifications
 

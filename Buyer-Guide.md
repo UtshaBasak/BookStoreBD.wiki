@@ -6,6 +6,11 @@ Everything a shopper does on BookStoreBD, from finding a book to sending one bac
 
 - **Sign up** with your name, e-mail and a password. A one-time code is sent to
   your e-mail to confirm it. You must be 18 or older.
+- **Choosing a password:** at least 12 characters, with a lowercase and an
+  uppercase letter, a number and a symbol. It must not contain your name or
+  e-mail, be a common password, or use runs like "aaaa" or "1234", and it must
+  not have leaked in a known data breach. The form ticks each rule off as you
+  type. A password you set before these rules still works.
 - **Forgot your password?** Use "Forgot password" on the sign-in page; a code
   comes by e-mail.
 - Every account can both buy and sell. Your profile has a **Buyer / Seller**
@@ -14,6 +19,12 @@ Everything a shopper does on BookStoreBD, from finding a book to sending one bac
 ## Finding books
 
 - **Search** by title, author or ISBN from the bar at the top of every page.
+  Suggestions appear as you type: books, sellers, and "search for". Use the
+  arrow keys and Enter, or tap one.
+- **Bangla or English, either way:** type "pather panchali" to find পথের
+  পাঁচালী, or "হ্যারি পটার" to find Harry Potter.
+- **Sellers** whose name matches your search are listed above the books; tap
+  one to open their shop.
 - **Browse** at `/filter`, with filters for new or used, condition, category,
   price range, star rating (1 to 5 and up), in stock only, and deals only.
 - **Sort** by Relevant (deals first), biggest % off, biggest ৳ saving, newest,
@@ -28,8 +39,24 @@ Everything a shopper does on BookStoreBD, from finding a book to sending one bac
 ## Wishlist
 
 Tap the heart on any book to save it. The wishlist sorts by recently saved,
-saved first, in stock first, biggest discount, price, or title. You get a
-notification when a saved book goes on a deal.
+saved first, in stock first, biggest discount, price, or title.
+
+For books in your wishlist or cart, you get a notification when:
+
+- the price drops below what it was when you added it;
+- only five or fewer copies are left.
+
+## Sold out?
+
+Choose **Notify me when it is back** on the book's page, your wishlist or your
+cart. The seller is told someone is waiting, and you get a notification as
+soon as copies are added. Press it again to withdraw the request.
+
+## Sharing a book
+
+**Share** on a book's page sends it to Facebook, WhatsApp, X, Telegram or
+e-mail, or copies the link. On a phone, **More options** opens the phone's own
+share sheet. The link previews as the book itself, with its cover and price.
 
 ## Cart
 
@@ -44,7 +71,9 @@ notification when a saved book goes on a deal.
 ## Checkout
 
 1. Open the cart and choose **Proceed to Checkout**.
-2. Fill in your name, phone, division, district and address.
+2. Fill in your name, phone, division, district and address, and if you like,
+   a **note to the seller** (up to 300 characters), such as "please call
+   before delivery".
 3. Delivery is **70 Tk** in Dhaka district and **120 Tk** everywhere else,
    worked out from the district you choose.
 4. Apply a promo code if you have one:
@@ -55,7 +84,8 @@ notification when a saved book goes on a deal.
 5. **Confirm Order.** You pay cash when it arrives.
 
 Delivery takes about 3 working days in Dhaka and 5 elsewhere. Every book in one
-checkout shares a 16-character order number.
+checkout shares a 16-character order number; the **Copy** button beside it
+copies it. You get a confirmation e-mail, and another when it is delivered.
 
 ## Tracking an order
 
@@ -64,7 +94,8 @@ filter and sorting. **Track Your Order** shows its progress:
 
 Order Confirmed → Processing → Shipped → Out for Delivery → Delivered.
 
-The notification bell tells you each time it moves.
+The notification bell tells you each time it moves. **Download PDF** on the
+order's page saves a receipt: the books, the delivery address and what you pay.
 
 ## Cancelling
 
@@ -79,9 +110,10 @@ You have **7 days from delivery** to ask for a return.
 
 1. Profile → **Buyer Profile** → **Order List** has **Return the whole order**,
    or **Book List** has **Return** on each book you bought.
-2. Describe what is wrong, add photos if you can, and give the **bKash number**
-   for your refund.
-3. If it is approved, you are e-mailed where to send the book. We pay the courier.
+2. Describe what is wrong, add **at least one photo**, and give the **bKash
+   number** for your refund.
+3. You get a notification and an e-mail with the decision. If it is approved,
+   the e-mail says how to send the book back. We pay the courier.
 4. The book's price is refunded to your bKash within 15 working days of it
    reaching us. The original delivery charge is not refunded.
 
@@ -100,4 +132,5 @@ can send text and pictures, and unread messages show on the chat icon.
 
 The bell in the header shows how many are unread and the latest few;
 **See all** opens the full list. You hear about your orders, cancellations,
-return decisions, replies to your reviews, and deals on saved books.
+return decisions, replies to your reviews, price drops and low stock on books
+you saved or carted, a sold-out book coming back, and messages from the shop.

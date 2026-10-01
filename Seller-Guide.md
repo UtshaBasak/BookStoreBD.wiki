@@ -35,16 +35,30 @@ there and save them all at once.
 
 A **discount** is either a percentage or an amount of taka off, up to 90%. It
 applies straight away and puts the book in **Quick deals** on the homepage.
-Buyers see the sale price with the old price struck through. Everyone who saved
-the book to their wishlist is notified.
+Buyers see the sale price with the old price struck through. Everyone with the
+book in their cart or wishlist is told when its price falls below what they saw.
 
-When a book's stock reaches 0 it stays in buyers' carts marked sold out, and
-comes back to life when you restock.
+## Stock alerts and requests
+
+- You get a notification when a book drops to **five or fewer** copies, and
+  again when it **sells out**.
+- When a book is sold out, buyers can choose **Notify me when it is back**.
+  You are told each time someone asks, and the Book List shows how many buyers
+  are waiting beside its stock.
+- Add copies and everyone waiting is told it is back.
+
+A sold-out book stays in buyers' carts marked sold out, and comes back to life
+when you restock.
 
 ## Handling an order
 
-You are notified the moment someone orders one of your books. Profile → Seller
-Profile → **Order List** lists them, with a status filter and sorting.
+You are notified, and e-mailed, the moment someone orders one of your books.
+Profile → Seller Profile → **Order List** lists them, with a status filter and
+sorting. If the buyer left a **note** at checkout, it is shown on the order.
+
+**Download PDF** on an order's page saves a slip of your books in it: the
+buyer, the delivery area, and what you will be paid. The **Copy** button
+copies the order number.
 
 Open an order to move your books along:
 
@@ -53,15 +67,22 @@ Open an order to move your books along:
 | Order Confirmed → Processing → Shipped | Out for Delivery → Delivered |
 
 Once an order is past **Shipped**, it is out of your hands: the shop updates it
-until it is delivered.
+until it is delivered, and you are notified of each step. You get an e-mail when
+it is delivered, with the date your payment becomes due.
 
 If an order contains other sellers' books, you only see and move your own.
 
 ## Cancelling
 
 You can cancel **your books** in an order until they are shipped, for example
-if a copy turns out to be damaged. Give a reason; the buyer is told. The stock
-goes back on sale.
+if a copy turns out to be damaged. Give a reason; the buyer is told, and you
+both get an e-mail. The stock goes back on sale.
+
+## Returns
+
+If a buyer asks to return one of your books, you get a notification and an
+e-mail with what they say is wrong. BookStoreBD decides, from their photos, and
+your payment for those books waits until then.
 
 ## Getting paid
 

@@ -10,6 +10,19 @@ first visit after that can take up to a minute; after that it is quick.
 Check spam and promotions. Codes expire, so ask for a new one rather than
 using an old one.
 
+**My password is refused.**
+New passwords need at least 12 characters, a lowercase and an uppercase letter,
+a number and a symbol, and must not contain your name or e-mail, be a common
+password, or use runs like "1234". The list under the field shows which rule
+is missing. If they are all ticked but it is still refused, that password has
+leaked in a data breach somewhere else; choose another. Passwords set before
+these rules keep working.
+
+**I typed a Bangla title in English and it found something close.**
+On purpose: the search matches by sound across Bangla and English, so spellings
+like "putul nacher itikotha" and "itikatha" both find পুতুলনাচের ইতিকথা. Exact
+matches come first.
+
 **Why can I not list a book?**
 Add your bKash merchant number to your profile first (Profile → Seller Profile → Add it
 now). Sales are paid to it.
