@@ -11,7 +11,7 @@ Check spam and promotions. Codes expire, so ask for a new one rather than
 using an old one.
 
 **Why can I not list a book?**
-Add your bKash merchant number to your profile first (Profile → Seller → Add it
+Add your bKash merchant number to your profile first (Profile → Seller Profile → Add it
 now). Sales are paid to it.
 
 **A book in my cart says sold out.**

@@ -13,7 +13,7 @@ price when they sell.
 
 ## Listing a book
 
-Profile → Seller → **List a book** (`/add-book`):
+Profile → **Seller Profile** → **Add Book** (`/add-book`):
 
 - Title, author, publisher, ISBN, language, page count
 - New or used, and its condition
@@ -30,7 +30,7 @@ your books.
 
 ## Prices, stock and discounts
 
-**Your Books** (Profile → Seller) lists every listing. Change prices or stock
+**Book List** (Profile → Seller Profile) lists every listing. Change prices or stock
 there and save them all at once.
 
 A **discount** is either a percentage or an amount of taka off, up to 90%. It
@@ -44,7 +44,7 @@ comes back to life when you restock.
 ## Handling an order
 
 You are notified the moment someone orders one of your books. Profile → Seller
-→ **Your Orders** lists them, with a status filter and sorting.
+Profile → **Order List** lists them, with a status filter and sorting.
 
 Open an order to move your books along:
 
@@ -72,7 +72,7 @@ You are paid once the buyer can no longer return the book:
 3. The shop sends the books' price **minus 5%** to your bKash merchant number,
    and records the bKash transaction ID.
 
-Delivery charges are not part of your payout or the fee. Your Orders shows
+Delivery charges are not part of your payout or the fee. The Order List shows
 where each payment stands: awaiting delivery, payable from a date, on hold for
 a return, due, or paid with its transaction ID. You get a notification when it
 is paid.

@@ -59,7 +59,7 @@ checkout shares a 16-character order number.
 
 ## Tracking an order
 
-Profile → Buyer → **Your Orders** lists every order, with search, a status
+Profile → **Buyer Profile** → **Order List** lists every order, with search, a status
 filter and sorting. **Track Your Order** shows its progress:
 
 Order Confirmed → Processing → Shipped → Out for Delivery → Delivered.
@@ -77,8 +77,8 @@ return once it arrives.
 
 You have **7 days from delivery** to ask for a return.
 
-1. Profile → Buyer → **Your Orders** has **Return the whole order**, or
-   **Your Purchased Books** has **Return** on each book.
+1. Profile → **Buyer Profile** → **Order List** has **Return the whole order**,
+   or **Book List** has **Return** on each book you bought.
 2. Describe what is wrong, add photos if you can, and give the **bKash number**
    for your refund.
 3. If it is approved, you are e-mailed where to send the book. We pay the courier.
