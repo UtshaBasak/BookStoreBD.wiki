@@ -34,7 +34,8 @@ Everything a shopper does on BookStoreBD, from finding a book to sending one bac
   picks for you, Shop by category, Bestsellers, Popular writers, Top rated,
   Under ৳300, and Recently viewed.
 - On a book page, the seller's name and **Visit shop** open the seller's shop:
-  their banner, how many copies they have sold, their rating, and all their books.
+  their banner, how many copies they have sold, their seller rating, and all
+  their books. The seller's rating also shows under their name on the book page.
 
 ## Wishlist
 
@@ -117,11 +118,15 @@ You have **7 days from delivery** to ask for a return.
 4. The book's price is refunded to your bKash within 15 working days of it
    reaching us. The original delivery charge is not refunded.
 
-## Reviews
+## Reviews and seller ratings
 
-You can review a book you bought (not cancelled) from its page. The seller may
-answer your review. Anyone can report a review; it stays up until an
-administrator decides.
+You can review a book you bought (not cancelled) from its page, and rate a
+seller you have bought from on their shop page: stars, an optional headline,
+and a few words about packing, delivery and how they answered. You can edit or
+remove either at any time.
+
+The seller may answer, and you are notified when they do. Anyone signed in can
+report a review or rating; it stays up until an administrator decides.
 
 ## Chat
 

@@ -65,7 +65,7 @@ then delivered.
 
 One collection per model: users, books (`addbooks`), carts, wishlists, orders
 (one document per book in an order, grouped by `orderNumber`), returns,
-reviews and their reports, chat messages, notifications (kept 90 days), and
+reviews and seller ratings with their reports, chat messages, notifications (kept 90 days), and
 refresh tokens.
 
 Covers and photos go straight from the browser to Cloudinary when it is

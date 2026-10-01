@@ -16,8 +16,8 @@ button. The logo at the top left goes back to the shop.
 | **Book List** | Every listing, with its seller | New/old, in stock / running low / sold out, discounted or not; newest, oldest, title, price, least stock |
 | **Return Management** | Return requests, with the buyer's photos and refund bKash number | Pending / approved / rejected; newest, oldest |
 | **Seller Payouts** | What sellers are owed and have been paid | To pay / in return window / paid; oldest, newest, amount |
-| **Reviews** | Every review in the shop | Stars, seller replied or not, reported or not; newest, oldest, rating, most reported |
-| **Reported Reviews** | Reviews someone objected to | Stars; most reported, newest, oldest, rating |
+| **Reviews** | Every book review and seller rating | Stars, seller replied or not, reported or not; newest, oldest, rating, most reported |
+| **Reported Reviews** | Reviews and ratings someone objected to | Stars; most reported, newest, oldest, rating |
 | **Messages** | Notify or e-mail buyers and sellers | Chosen people, buyers, sellers or everyone |
 
 ## Orders
@@ -59,8 +59,11 @@ until they add one.
 
 ## Reviews
 
+Both review pages have two tabs: **Book reviews** and **Seller ratings**. A
+notification about a reported seller rating opens the second.
+
 Reporting hides nothing: a reported review stays up and keeps counting
-towards the book's score until you decide.
+towards the book's or the seller's score until you decide.
 
 - **Remove the review** if it breaks the rules. It stops counting towards the score.
 - **It is fine — clear the reports** (in Reported Reviews) to leave it up and empty its reports.

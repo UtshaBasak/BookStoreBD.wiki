@@ -24,8 +24,8 @@ Profile → **Seller Profile** → **Add Book** (`/add-book`):
 ## Your shop page
 
 Every seller has a public page at `/shop/<your username>`. It shows your banner,
-picture, books listed, books in stock, copies sold, your average rating, and all
-your books with search and sorting. Buyers reach it from your name on any of
+picture, your seller rating, books listed, books in stock, copies sold, the
+average rating of your books, and all your books with search and sorting. Buyers reach it from your name on any of
 your books.
 
 ## Prices, stock and discounts
@@ -100,8 +100,11 @@ is paid.
 
 ## Reviews and messages
 
-You are notified when a buyer reviews your book, and you can **reply** to it
-from the book page. Only the seller of a book can answer its reviews.
+You are notified when a buyer reviews your book or rates you as a seller. You
+can **reply** to a book review on the book page, and to a rating of you in
+**Seller ratings** on your shop page. Only buyers who have ordered from you can
+rate you, and you cannot rate yourself. If a review or rating breaks the rules,
+**Report** it and an administrator will look at it.
 
 Buyers can message you from your books or your shop page; answer them in
 **Chat**.

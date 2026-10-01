@@ -91,7 +91,8 @@ number on their profile. Delivery charges are not included.
 | Return decided | ✅ | ✅ | |
 | Payout sent | | ✅ | |
 | New review / reply | ✅ ² | ✅ ² | |
-| Review reported | | | ✅ |
+| New seller rating / reply | ✅ ² | ✅ ² | |
+| Review or seller rating reported | | | ✅ |
 | Price below what they added it at ³ | ✅ | | |
 | Five or fewer left ³ | ✅ | ✅ | |
 | Sold out | | ✅ | |
@@ -99,8 +100,8 @@ number on their profile. Delivery charges are not included.
 | A requested book is back | ✅ ⁴ | | |
 | A message from the shop | ✅ | ✅ | |
 
-¹ When someone else moved it. ² The seller hears of a review; the reviewer hears
-of a reply. ³ Buyers with the book in their cart or on their wishlist. ⁴ Whoever
+¹ When someone else moved it. ² The seller hears of a review or rating; the
+reviewer hears of a reply. ³ Buyers with the book in their cart or on their wishlist. ⁴ Whoever
 asked for it.
 
 ## E-mails
