@@ -1,0 +1,63 @@
+# Troubleshooting and FAQ
+
+## Using the shop
+
+**The site takes a long time to open.**
+It is on Render's free plan, which sleeps after about 15 quiet minutes. The
+first visit after that can take up to a minute; after that it is quick.
+
+**I did not get my sign-up or password-reset code.**
+Check spam and promotions. Codes expire, so ask for a new one rather than
+using an old one.
+
+**Why can I not list a book?**
+Add your bKash merchant number to your profile first (Profile → Seller → Add it
+now). Sales are paid to it.
+
+**A book in my cart says sold out.**
+It sold out after you added it. It stays in your cart for when it is back, and
+is left out of checkout. See the [Buyer Guide](Buyer-Guide#cart).
+
+**Can I cancel my order?**
+Yes, until the seller starts preparing it. After that, message the seller, or
+ask for a return once it arrives. The full rules are in
+[Orders, Returns and Payouts](Orders-Returns-and-Payouts).
+
+**When does a seller get paid?**
+Seven days after delivery, once no return is open: the books' price minus 5%,
+by bKash.
+
+**Is there online payment?**
+Not yet; it is cash on delivery. bKash, Nagad and card payments are planned. See
+"Coming soon" in the [README](https://github.com/UtshaBasak/BookStoreBD#coming-soon).
+
+## Development
+
+**The server will not start: `MONGO` or `JWT_SECRET` is missing.**
+Copy `server/.env.example` to `server/.env` and fill them in. `JWT_SECRET` must
+be at least 32 characters (`openssl rand -hex 48`).
+
+**`npm run dev` works, but my type error was not caught.**
+Vite and `tsx` strip types without checking them. Run `npm run typecheck`.
+
+**A `--` flag is ignored in PowerShell.**
+PowerShell drops `--` when it calls npm, so `npm run x -- --flag` loses the
+flag. Use the script's own variant where there is one, such as
+`npm run migrate:images:dry`, or run the command from Git Bash.
+
+**Edits do not reload inside Docker on Windows.**
+File events from a Windows host do not reach a Linux container. The compose
+file already sets both watchers to poll. If reloads stop, restart the service
+with `docker compose restart server` or `client`.
+
+**The tests do not use my `server/.env`.**
+On purpose. The server suite never reads it and starts its own in-memory
+MongoDB, so it gives the same result on every machine.
+
+**The live site did not update after a push.**
+Check the deploy's progress in Render's dashboard. A failed build leaves the
+previous version running, and the build log says why.
+
+**Something else is wrong.**
+[Open an issue](https://github.com/UtshaBasak/BookStoreBD/issues/new?template=bug_report.md)
+with what you did, what you expected, and what happened. A screenshot helps.

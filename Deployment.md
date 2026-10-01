@@ -1,0 +1,50 @@
+# Deployment
+
+The live site, <https://bookstorebd-loum.onrender.com>, is one
+[Render](https://render.com) web service in Singapore. It serves both the API and
+the built site, and its database is a MongoDB Atlas cluster in the same region.
+
+## How a change goes live
+
+1. Push to `master`, or merge a pull request into it.
+2. Render builds automatically: it installs both packages and runs `npm run build`.
+3. It starts `npm start`, waits for `/health` to answer, and switches traffic over.
+
+A deploy takes a few minutes. CI runs on GitHub at the same time, and CodeQL
+scans the code on every push.
+
+## Settings
+
+The service is described in
+[`render.yaml`](https://github.com/UtshaBasak/BookStoreBD/blob/master/render.yaml).
+Secrets are set on the service's **Environment** page in Render:
+
+| Variable | What |
+| --- | --- |
+| `MONGO` | The Atlas connection string |
+| `ADMIN_EMAILS` | Who becomes an administrator |
+| `SMTP_USER` | The Gmail address e-mails come from |
+| `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, `GMAIL_REFRESH_TOKEN` | Gmail's web API, used because Render's free plan blocks SMTP |
+| `CLOUDINARY_API_SECRET` | Image hosting |
+
+Render generates `JWT_SECRET`. Change settings on the Environment page, **not**
+with a Blueprint sync: the service was renamed, so a sync would create a second
+service.
+
+## Things to know
+
+- **Cold starts.** On the free plan the service sleeps after about 15 idle
+  minutes, and the next visit can take up to a minute while it wakes.
+- **E-mail** goes through Gmail's web API, since SMTP ports are blocked.
+- **Separate databases.** The team's original MernBookstore must never share
+  this database: at start-up this version drops any index its schemas do not
+  define.
+
+## Checking a build before it goes out
+
+```bash
+export JWT_SECRET=$(openssl rand -hex 48)
+docker compose -f docker-compose.prod.yml up --build
+```
+
+This serves a real production build on <http://localhost:8080>.
