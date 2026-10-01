@@ -10,6 +10,11 @@ first visit after that can take up to a minute; after that it is quick.
 Check spam and promotions. Codes expire, so ask for a new one rather than
 using an old one.
 
+**I did not get my sign-in code.**
+With two-step sign-in on, the code goes to your account's e-mail address and
+lasts 10 minutes. Check Spam, then choose **Send a new code**. Each new code
+replaces the last one.
+
 **My password is refused.**
 New passwords need at least 12 characters, a lowercase and an uppercase letter,
 a number and a symbol, and must not contain your name or e-mail, be a common

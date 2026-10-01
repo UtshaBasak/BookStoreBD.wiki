@@ -11,6 +11,10 @@ Everything a shopper does on BookStoreBD, from finding a book to sending one bac
   e-mail, be a common password, or use runs like "aaaa" or "1234", and it must
   not have leaked in a known data breach. The form ticks each rule off as you
   type. A password you set before these rules still works.
+- **Two-step sign-in (optional):** on your profile, choose **Turn on two-step
+  sign-in**. From then on, after your password we e-mail you a 6-digit code to
+  finish signing in, so a password alone is not enough. Turning it off asks for
+  your password.
 - **Forgot your password?** Use "Forgot password" on the sign-in page; a code
   comes by e-mail.
 - Every account can both buy and sell. Your profile has a **Buyer / Seller**
