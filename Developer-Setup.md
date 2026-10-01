@@ -24,11 +24,11 @@ cp client/.env.example client/.env
 
 Fill in `server/.env`. At minimum you need `MONGO` and `JWT_SECRET` (32+
 characters; `openssl rand -hex 48` makes one), plus `SMTP_USER` and `SMTP_PASS`
-for e-mail. The server refuses to start, and says why, if `MONGO` or
-`JWT_SECRET` is missing.
+for e-mail. The server checks these at start-up and explains anything
+missing. For demo data, also set `SEED_PASSWORD` to a password of your choice.
 
 ```bash
-npm run seed   # demo accounts and books (optional)
+npm run seed   # demo accounts and books, using your SEED_PASSWORD (optional)
 npm run dev    # API and client together
 ```
 
@@ -43,16 +43,31 @@ To make yourself an administrator, put your e-mail in `ADMIN_EMAILS` in
 
 ## Option 2: Docker
 
-No Node or MongoDB to install:
+No Node or MongoDB to install. Compose reads its settings from `.env`:
 
 ```bash
+cp .env.example .env      # set JWT_SECRET and SEED_PASSWORD
 docker compose up --build
 docker compose run --rm seed
 ```
 
-The source is mounted into the containers, so edits reload as usual. The demo
-accounts it creates are listed in the README's
-[Running with Docker](https://github.com/UtshaBasak/BookStoreBD#running-with-docker).
+The source is mounted into the containers, so edits reload as usual. The seed
+creates `admin@`, `seller@` and `buyer@bookstorebd.local`, all using your
+`SEED_PASSWORD`.
+
+## Option 3: the published image
+
+The whole shop in one container, as the live site runs it:
+
+```bash
+docker run -p 4000:4000 \
+  -e MONGO="mongodb+srv://<your-cluster>/bookstorebd" \
+  -e JWT_SECRET="$(openssl rand -hex 48)" \
+  ghcr.io/utshabasak/bookstorebd
+```
+
+It contains no configuration of its own; supply any other setting from
+`server/.env.example` the same way.
 
 ## Everyday commands
 

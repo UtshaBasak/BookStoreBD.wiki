@@ -10,8 +10,10 @@ the built site, and its database is a MongoDB Atlas cluster in the same region.
 2. Render builds automatically: it installs both packages and runs `npm run build`.
 3. It starts `npm start`, waits for `/health` to answer, and switches traffic over.
 
-A deploy takes a few minutes. CI runs on GitHub at the same time, and CodeQL
-scans the code on every push.
+A deploy takes a few minutes. On GitHub at the same time, CI runs the checks,
+CodeQL scans the code, and a Docker image of the same build is published to
+[GitHub Packages](https://github.com/UtshaBasak/BookStoreBD/pkgs/container/bookstorebd).
+The service runs on Node.js 24.
 
 ## Settings
 
@@ -25,7 +27,7 @@ Secrets are set on the service's **Environment** page in Render:
 | `ADMIN_EMAILS` | Who becomes an administrator |
 | `SMTP_USER` | The Gmail address e-mails come from |
 | `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, `GMAIL_REFRESH_TOKEN` | Gmail's web API, used because Render's free plan blocks SMTP |
-| `CLOUDINARY_API_SECRET` | Image hosting |
+| `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` | Image hosting |
 
 Render generates `JWT_SECRET`. Change settings on the Environment page, **not**
 with a Blueprint sync: the service was renamed, so a sync would create a second
