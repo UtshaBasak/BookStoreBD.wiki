@@ -19,3 +19,4 @@
 - [Live site](https://bookstorebd-loum.onrender.com)
 - [README](https://github.com/UtshaBasak/BookStoreBD#readme)
 - [Report a bug](https://github.com/UtshaBasak/BookStoreBD/issues/new?template=bug_report.md)
+- [Share an idea](https://github.com/UtshaBasak/BookStoreBD/discussions/categories/ideas)
