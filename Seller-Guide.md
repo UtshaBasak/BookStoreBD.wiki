@@ -105,8 +105,10 @@ You are paid once the buyer can no longer return the book:
 
 Delivery charges are not part of your payout or the fee. The Order List shows
 where each payment stands: awaiting delivery, payable from a date, on hold for
-a return, due, or paid with its transaction ID. You get a notification when it
-is paid.
+a return, due, or paid with its transaction ID. When it is paid you get a
+notification and an e-mail with the amount, the fee and the bKash transaction
+ID. You can turn the e-mail off under **Notifications → Payouts** on your
+profile.
 
 ## Reviews and messages
 

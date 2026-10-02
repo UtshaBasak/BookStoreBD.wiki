@@ -1,6 +1,6 @@
 # Admin Guide
 
-The admin panel is at `/admin`. An account becomes an administrator when its
+The admin panel is at `/admin`, and opens on **Shop Analytics**. An account becomes an administrator when its
 e-mail is in the server's `ADMIN_EMAILS` setting; the role is applied the next
 time it signs in.
 
@@ -20,12 +20,15 @@ button. The logo at the top left goes back to the shop.
 | **Reviews** | Every book review and seller rating | Stars, seller replied or not, reported or not; newest, oldest, rating, most reported |
 | **Reported Reviews** | Reviews and ratings someone objected to | Stars; most reported, newest, oldest, rating |
 | **Messages** | Notify or e-mail buyers and sellers | Chosen people, buyers, sellers or everyone |
+| **Settings** | What you are notified about, in the panel and by e-mail | |
 
 ## Shop analytics
 
-The admin home shows the last 30 days in four figures; **Shop Analytics** has
-the rest. Choose the period at the top. Each figure is shown against the
-period just before it.
+Choose the period at the top. Each figure is shown against the period just
+before it. The page is live: it fetches the figures again every minute while it
+is open, and when you come back to the tab, so the charts and the sentences in
+**Worth knowing** follow the shop as it changes. The time under the heading
+says when they were last updated; **Refresh now** fetches them at once.
 
 - **Sales** are book totals, without delivery. **Fees earned** are the shop's
   5% on books delivered and not returned; the figure under it is the fee on
