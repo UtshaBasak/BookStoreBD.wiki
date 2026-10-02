@@ -20,7 +20,7 @@ button. The logo at the top left goes back to the shop.
 | **Reviews** | Every book review and seller rating | Stars, seller replied or not, reported or not; newest, oldest, rating, most reported |
 | **Reported Reviews** | Reviews and ratings someone objected to | Stars; most reported, newest, oldest, rating |
 | **Messages** | Notify or e-mail buyers and sellers | Chosen people, buyers, sellers or everyone |
-| **Settings** | What you are notified about, in the panel and by e-mail | |
+| **Settings** | What you are notified about, two-step sign-in for your account, and signing out everywhere else | |
 
 ## Shop analytics
 
