@@ -6,6 +6,15 @@ Everything a shopper does on BookStoreBD, from finding a book to sending one bac
 
 - **Sign up** with your name, e-mail and a password. A one-time code is sent to
   your e-mail to confirm it. You must be 18 or older.
+- **Or continue with Google:** one tap on the sign-in or sign-up page. If you
+  already have an account with the same e-mail, Google signs you in to it. To
+  sign in with your e-mail as well, choose a password in **Update Profile**.
+- **New here?** After you sign up you get a welcome e-mail and two
+  notifications: [How it works](https://bookstorebd-loum.onrender.com/how-it-works),
+  a short tour for buyers and sellers, and the set-up card on your profile,
+  which shows how far along your profile is and the next thing to add.
+- A quick **security check** may appear on the sign-in and sign-up forms. Most
+  of the time it passes by itself; now and then it asks for one tick.
 - **Choosing a password:** at least 12 characters, with a lowercase and an
   uppercase letter, a number and a symbol. It must not contain your name or
   e-mail, be a common password, or use runs like "aaaa" or "1234", and it must
@@ -17,14 +26,30 @@ Everything a shopper does on BookStoreBD, from finding a book to sending one bac
   your password.
 - **Forgot your password?** Use "Forgot password" on the sign-in page; a code
   comes by e-mail.
+- **Keeping your account safe:** after five wrong passwords in a row, signing
+  in is paused for 15 minutes. We e-mail you when your account is signed in to
+  from a browser we have not seen before, and when your password or bKash
+  number changes. Changing either asks for your current password. On your
+  profile, **Sign out everywhere else** ends every session but the one you are
+  using.
+- **Light or dark:** the moon or sun in the header switches between them, and
+  your profile has **Same as device**, **Light** and **Dark**.
+- **Cookies and storage:** on your first visit you choose what the site may
+  keep in your browser: everything, only what it needs, or each group on its
+  own. Change it any time from **Cookie settings** in the footer.
 - Every account can both buy and sell. Your profile has a **Buyer / Seller**
   switch at the top; the buyer side shows your orders and purchased books.
 
 ## Finding books
 
 - **Search** by title, author or ISBN from the bar at the top of every page.
-  Suggestions appear as you type: books, sellers, and "search for". Use the
-  arrow keys and Enter, or tap one.
+  Suggestions appear as you type: books, authors, categories, sellers, and
+  "search for". Before you type, it offers your recent searches and what is
+  popular. Use the arrow keys and Enter, Tab to complete a suggestion, or tap
+  one.
+- **Voice search:** tap the microphone in the search box and say the title,
+  in English or Bangla (choose **English** or **বাংলা** while it listens). It works in Chrome, Edge,
+  Safari and Samsung Internet.
 - **Bangla or English, either way:** type "pather panchali" to find পথের
   পাঁচালী, or "হ্যারি পটার" to find Harry Potter.
 - **Sellers** whose name matches your search are listed above the books; tap
@@ -37,6 +62,8 @@ Everything a shopper does on BookStoreBD, from finding a book to sending one bac
 - The **homepage** has shelves: Quick deals, Latest books, Trending now, Top
   picks for you, Shop by category, Bestsellers, Popular writers, Top rated,
   Under ৳300, and Recently viewed.
+- Every book shows how many people have **viewed** it and how many have it on
+  a **wishlist**, so you can see how sought-after it is.
 - On a book page, the seller's name and **Visit shop** open the seller's shop:
   their banner, how many copies they have sold, their seller rating, and all
   their books. The seller's rating also shows under their name on the book page.
@@ -56,6 +83,23 @@ For books in your wishlist or cart, you get a notification when:
 Choose **Notify me when it is back** on the book's page, your wishlist or your
 cart. The seller is told someone is waiting, and you get a notification as
 soon as copies are added. Press it again to withdraw the request.
+
+## The Wanted board
+
+Looking for a book nobody is selling? Ask for it on the
+[Wanted board](https://bookstorebd-loum.onrender.com/wanted). If someone has
+already asked for the same book, you are added to their request instead - so
+each book appears once, with how many people want it. Tap **I want this too**
+on any request to add your name.
+
+When a seller lists the book, everyone who asked gets a notification and an
+e-mail with a link to it.
+
+## Inviting friends
+
+On your profile, **Invite friends** sends up to five people an e-mail saying
+you invited them and what BookStoreBD is, with a link to join. You can add a
+short note. You hear when they join.
 
 ## Sharing a book
 
@@ -143,3 +187,7 @@ The bell in the header shows how many are unread and the latest few;
 **See all** opens the full list. You hear about your orders, cancellations,
 return decisions, replies to your reviews, price drops and low stock on books
 you saved or carted, a sold-out book coming back, and messages from the shop.
+
+**Choose what you hear about** on your profile, under **Notifications**: each
+kind can be on or off in the app and by e-mail separately. Security e-mails,
+such as a new sign-in or a password change, always arrive.

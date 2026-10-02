@@ -15,6 +15,28 @@ With two-step sign-in on, the code goes to your account's e-mail address and
 lasts 10 minutes. Check Spam, then choose **Send a new code**. Each new code
 replaces the last one.
 
+**The sign-in page says the security check could not load.**
+An ad blocker or privacy setting is blocking Cloudflare's check. Allow
+`challenges.cloudflare.com`, or try another browser, then reload the page.
+
+**It says to try again in 15 minutes.**
+After five wrong passwords in a row, signing in to that address pauses for 15
+minutes, to stop anyone guessing. Wait, or reset your password from the
+sign-in page.
+
+**I got an e-mail about a new sign-in.**
+If it was you on a new phone or browser, there is nothing to do. If not, reset
+your password, then choose **Sign out everywhere else** on your profile.
+
+**Updating my profile asks for my current password.**
+Only when you change your password or your bKash number, so nobody using an
+open session can. An account made with Google can choose a password without
+one.
+
+**Voice search does not appear.**
+It needs a browser with speech recognition: Chrome, Edge, Safari or Samsung
+Internet. Firefox does not have it yet. Allow the microphone when asked.
+
 **My password is refused.**
 New passwords need at least 12 characters, a lowercase and an uppercase letter,
 a number and a symbol, and must not contain your name or e-mail, be a common

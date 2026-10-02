@@ -21,6 +21,16 @@ Profile → **Seller Profile** → **Add Book** (`/add-book`):
 - Price in taka, and how many copies you have
 - Up to 10 photos. Clear photos sell fastest.
 
+## Readers already waiting
+
+Before you list, look at the [Wanted board](https://bookstorebd-loum.onrender.com/wanted):
+these are books people have asked for that nobody sells yet. **Have it? List
+it** opens the listing form with the details filled in. When a listing
+matches a request, everyone who asked is told straight away, with the link.
+
+Each of your books shows its **views** and how many **wishlists** it is on,
+so you can see which ones people are watching.
+
 ## Your shop page
 
 Every seller has a public page at `/shop/<your username>`. It shows your banner,

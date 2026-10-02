@@ -11,6 +11,7 @@ button. The logo at the top left goes back to the shop.
 
 | Section | What it is for | Filters and sorting |
 | --- | --- | --- |
+| **Shop Analytics** | How the shop is doing: sales, fees, what sells and when | 7, 30 or 90 days, 12 months, all time |
 | **User Management** | Every account. Delete one if needed. | Everyone / sellers / buyers only; newest, oldest, name |
 | **Transaction History** | Every order, with its books and totals | Status, date from/to; newest, oldest, total |
 | **Book List** | Every listing, with its seller | New/old, in stock / running low / sold out, discounted or not; newest, oldest, title, price, least stock |
@@ -19,6 +20,25 @@ button. The logo at the top left goes back to the shop.
 | **Reviews** | Every book review and seller rating | Stars, seller replied or not, reported or not; newest, oldest, rating, most reported |
 | **Reported Reviews** | Reviews and ratings someone objected to | Stars; most reported, newest, oldest, rating |
 | **Messages** | Notify or e-mail buyers and sellers | Chosen people, buyers, sellers or everyone |
+
+## Shop analytics
+
+The admin home shows the last 30 days in four figures; **Shop Analytics** has
+the rest. Choose the period at the top. Each figure is shown against the
+period just before it.
+
+- **Sales** are book totals, without delivery. **Fees earned** are the shop's
+  5% on books delivered and not returned; the figure under it is the fee on
+  books still on their way.
+- **Sales over time** switches between sales, orders, new members and new
+  listings. **Show the numbers** gives the same figures as a table.
+- **Busy hours** shades each weekday and hour by how many orders came in,
+  Dhaka time. Point at a square for its count.
+- **Worth knowing** puts the main points into sentences: the busiest time,
+  the best-selling category, searches that found nothing, and the most-wanted
+  book.
+- **Searches that found nothing** and the **Wanted board** card show books
+  people want that nobody sells: worth telling sellers about.
 
 ## Orders
 

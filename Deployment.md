@@ -28,12 +28,20 @@ Secrets are set on the service's **Environment** page in Render:
 | `SMTP_USER` | The Gmail address e-mails come from |
 | `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, `GMAIL_REFRESH_TOKEN` | Gmail's web API, used because Render's free plan blocks SMTP |
 | `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET` | Image hosting |
+| `DATA_ENCRYPTION_KEY` | Encrypts phone numbers, addresses and bKash numbers. Make one with `openssl rand -base64 32` and keep a copy: without it those fields cannot be read |
+| `TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY` | The bot check on sign-in and sign-up, from Cloudflare Turnstile. Off until both are set |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Continue with Google: a "Web application" OAuth client whose redirect URI is `https://bookstorebd-loum.onrender.com/api/auth/google/callback` |
 
 Render generates `JWT_SECRET`. Change settings on the Environment page, **not**
 with a Blueprint sync: the service was renamed, so a sync would create a second
 service.
 
 ## Things to know
+
+- **Encrypting existing records.** After setting `DATA_ENCRYPTION_KEY`, new
+  and updated records are encrypted. To encrypt the ones already there, run
+  `npm run encrypt:existing` in `server/` once, with the same `MONGO` and key.
+  Records are read correctly either way.
 
 - **Cold starts.** On the free plan the service sleeps after about 15 idle
   minutes, and the next visit can take up to a minute while it wakes.
